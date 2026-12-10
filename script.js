@@ -26,11 +26,11 @@ const grid = document.getElementById("grid");
 products.forEach(product => {
   const div = document.createElement("div");
   div.classList.add("product");
-  div.innerHTML = 
+  div.innerHTML = `
     <img src="${product.image}" alt="${product.name}">
     <h3>${product.name}</h3>
     <p>${product.price}</p>
     <a href="https://wa.me/201125278228" class="btn" target="_blank">ORER NOW</a>
-  ;
+  `;
   grid.appendChild(div);
 });

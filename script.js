@@ -2,22 +2,22 @@ const products = [
   {
     name: "تيشيرت أسود كلاسيك",
     price: "250 جنيه",
-    image: "images/tshirt1.jpg"
+    image: "images/tshirt1.webp"
   },
   {
     name: "تيشيرت أبيض سادة",
     price: "230 جنيه",
-    image: "images/tshirt2.jpg"
+    image: ""
   },
   {
     name: "تيشيرت أزرق كاجوال",
     price: "270 جنيه",
-    image: "images/tshirt3.jpg"
+    image: ""
   },
   {
     name: "تيشيرت رياضي رمادي",
     price: "300 جنيه",
-    image: "images/tshirt4.jpg"
+    image: ""
   }
 ];
 
@@ -27,7 +27,7 @@ products.forEach(product => {
   const div = document.createElement("div");
   div.classList.add("product");
   div.innerHTML = `
-    <img src="${product.image}" alt="${product.name}">
+    ${product.image ? `<img src="${product.image}" alt="${product.name}">` : ""}
     <h3>${product.name}</h3>
     <p>${product.price}</p>
     <a href="https://wa.me/201125278228" class="btn" target="_blank">ORER NOW</a>
